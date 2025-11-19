@@ -1,0 +1,5 @@
+{:paths []
+ :aliases
+ {:kernel {:extra-deps {nucleus/kernel {:local/root "modules/kernel"}}}
+  :desktop {:extra-deps {nucleus/desktop {:local/root "modules/desktop"}}}
+  :cli {:extra-deps {nucleus/cli {:local/root "modules/cli"}}}}}

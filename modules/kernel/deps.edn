@@ -1,0 +1,5 @@
+{:paths ["src"]
+ :deps {org.clojure/clojure {:mvn/version "1.12.0"}
+        nucleus/shared {:local/root "../shared"}
+        io.github.wotbrew/o-doyle {:git/sha "bae8826c70560f8b2f2d3c2b63ff1b2a23b1a7e5"}
+        io.replikativ/datahike {:mvn/version "0.6.1569"}}}

@@ -1,0 +1,28 @@
+{:tasks
+ {:requires ([babashka.fs :as fs])
+
+  test
+  {:doc "Run tests for all modules"
+   :task (do
+           (println "Running tests for all modules...")
+           (println "Note: Individual module tests to be implemented"))}
+
+  repl:shared
+  {:doc "Start REPL with shared module"
+   :task (shell "clojure -M:shared -m clojure.main")}
+
+  repl:kernel
+  {:doc "Start REPL with kernel module"
+   :task (shell "clojure -M:kernel -m clojure.main")}
+
+  repl:desktop
+  {:doc "Start REPL with desktop module"
+   :task (shell "clojure -M:desktop -m clojure.main")}
+
+  repl:cli
+  {:doc "Start REPL with cli module"
+   :task (shell "clojure -M:cli -m clojure.main")}
+
+  verify
+  {:doc "Verify project structure and specs"
+   :task (shell "clojure test_structure.clj")}}}

@@ -1,0 +1,4 @@
+{:paths ["src"]
+ :deps {org.clojure/clojure {:mvn/version "1.12.0"}
+        nucleus/shared {:local/root "../shared"}
+        io.github.humbleui/humbleui {:mvn/version "0.17.1"}}}
