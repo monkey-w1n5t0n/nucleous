@@ -25,4 +25,4 @@
 
   verify
   {:doc "Verify project structure and specs"
-   :task (shell "clojure test_structure.clj")}}}
+   :task (shell "./verify_structure.sh")}}}
