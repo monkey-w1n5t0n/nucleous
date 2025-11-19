@@ -1,0 +1,16 @@
+{:paths ["src" "../shared/src"]
+ :deps {cheshire/cheshire {:mvn/version "5.13.0"}
+        babashka/http-client {:mvn/version "0.4.19"}
+        org.babashka/cli {:mvn/version "0.8.61"}}
+
+ :tasks
+ {:requires ([babashka.fs :as fs]
+             [clojure.string :as str])
+
+  capture
+  {:doc "Capture a quick note or todo"
+   :task (load-file "src/nucleus/cli/capture.clj")}
+
+  dashboard
+  {:doc "Show active todos from the kernel"
+   :task (load-file "src/nucleus/cli/dashboard.clj")}}}
