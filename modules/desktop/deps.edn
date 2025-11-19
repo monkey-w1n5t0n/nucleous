@@ -1,4 +1,7 @@
-{:paths ["src"]
+{:paths ["src" "test"]
  :deps {org.clojure/clojure {:mvn/version "1.12.0"}
         nucleus/shared {:local/root "../shared"}
-        io.github.humbleui/humbleui {:mvn/version "0.17.1"}}}
+        io.github.humbleui/humbleui {:mvn/version "0.17.1"}
+        datascript/datascript {:mvn/version "1.7.3"}
+        com.cognitect/transit-clj {:mvn/version "1.0.333"}
+        http-kit/http-kit {:mvn/version "2.8.0"}}}
